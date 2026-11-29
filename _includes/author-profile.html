@@ -8,10 +8,26 @@
     <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
   </div>
 
-  <div class="author__content">
+<div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
+
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
-  </div>
+
+    <!-- 学校校徽 -->
+    <div style="display: flex; align-items: center; gap: 15px; margin: 12px 0;">
+        <a href="https://www.cuc.edu.cn/" target="_blank">
+            <img src="{{ base_path }}/images/cuc-logo-512px.png"
+                 alt="CUC"
+                 style="width: 65px; height: 65px; object-fit: contain;">
+        </a>
+        <a href="https://www.bit.edu.cn/" target="_blank">
+            <img src="{{ base_path }}/images/bit-logo-512px.png"
+                 alt="BIT"
+                 style="width: 65px; height: 65px; object-fit: contain;">
+        </a>
+    </div>
+
+</div>
 
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
