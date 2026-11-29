@@ -24,7 +24,7 @@ My research interests include radar signal processing, terahertz imaging, and AI
 
 
 # 🔥 News
-- *2026.11*: &nbsp;🎉🎉 My second journal paper has been submitted in _IEEE Transcations on Vehicular Technology_.
+- *2026.11*: &nbsp;🎉🎉 My third journal paper has been submitted in _IEEE Transcations on Vehicular Technology_.
 - *2026.09*: &nbsp;🚀🚀 My second journal paper has been published in _IEEE Wireless Communications Letters_.
 - *2026.06*: &nbsp;🎉🎉 Graduated from Communication University of China!
 - *2026.02*: &nbsp;🚀🚀 My first journal paper has been published in _Physical Communication_.
